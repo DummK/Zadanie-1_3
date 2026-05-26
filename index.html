@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 1.2</title>
+</head>
+<body>
+
+  <div class="card">
+
+  </div>
+
+  <div class="card">
+
+  </div>
+
+  <div class="card">
+
+  </div>
+
+
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script>
+
+    let tablicaTytulow = ["Tytul 1", "Tytul 2", "Tytul 3"];
+
+    tablicaTytulow.forEach(tyt => {
+      const element = React.createElement(
+              'h2',
+              null,
+              tyt
+      );
+
+      const root = ReactDOM.createRoot(document.getElementsByClassName('card').item(tablicaTytulow.indexOf(tyt)));
+
+      root.render(element);
+    })
+
+</script>
+</body>
+</html>
